@@ -2,6 +2,10 @@
 
 一份从零实现的日常健康手账。用原生 HTML、CSS 和 JavaScript 编写，无需安装前端依赖。默认从空白开始，记录留在当前浏览器。
 
+## 在线演示
+
+[打开暖暖日记 V2](https://fqq-537.github.io/warm-health-diary-v2/) · [使用虚构数据体验](https://fqq-537.github.io/warm-health-diary-v2/?demo=1#home)
+
 ## 界面截图
 
 以下为运行中的 V2 实际截图，使用内置的**虚构演示数据**。
